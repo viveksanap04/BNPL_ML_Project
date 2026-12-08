@@ -26,10 +26,8 @@ the task is multiclass classification.
 ## Dataset information
 
 - **File used:** `dataset/raw/bnpl_dataset.csv`
-- **Source:** Kaggle, as identified by the project owner. The Kaggle page,
-  author, and dataset URL were not included with the supplied file; add them
-  here if you have the exact listing so the source can be cited accurately.
-- **Rows and columns:** checked from the actual CSV when the notebooks or
+- **Source:** Kaggle,[(https://www.kaggle.com/datasets/bhanageviraj/buy-now-pay-later-bnpl-dataset)]
+- **Rows and columns:**(50000, 13)
   `run_project.py` are run. The project does not assume the expected size.
 - **Target:** `Repayment_Status`
 - **Identifier:** `Transaction_ID` is excluded from model training.
