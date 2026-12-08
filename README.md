@@ -28,7 +28,6 @@ the task is multiclass classification.
 - **File used:** `dataset/raw/bnpl_dataset.csv`
 - **Source:** Kaggle,[(https://www.kaggle.com/datasets/bhanageviraj/buy-now-pay-later-bnpl-dataset)]
 - **Rows and columns:**(50000, 13)
-  `run_project.py` are run. The project does not assume the expected size.
 - **Target:** `Repayment_Status`
 - **Identifier:** `Transaction_ID` is excluded from model training.
 - **Target classes:** Paid On Time, Late Payment, and Defaulted (confirmed by
